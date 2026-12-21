@@ -15,9 +15,7 @@ on:
       - ".github/workflows/profile.yml"
       - ".github/scripts/**"
 
-permissions:
-  contents: write
-  actions: write # per riattivare il workflow (vedi ultimo step)
+permissions: {}
 
 concurrency:
   group: profile
@@ -26,10 +24,15 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: write # per riattivare il workflow (vedi ultimo step)
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
 
-      - uses: actions/setup-node@v5
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: 22
 
@@ -40,6 +43,8 @@ jobs:
           GH_LOGIN: ${{ github.repository_owner }}
 
       - name: Pubblica i grafici sul branch output
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -49,8 +54,9 @@ jobs:
           cp "$RUNNER_TEMP"/dist/*.svg "$RUNNER_TEMP"/dist/stats.json .
           git add -A
           git commit -q -m "Aggiorna i grafici del profilo"
+          AUTH_HEADER="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
           for attempt in 1 2 3; do
-            git push -f origin output && exit 0
+            git -c "http.https://github.com/.extraheader=${AUTH_HEADER}" push -f origin output && exit 0
             sleep $((attempt * 10))
           done
           exit 1
