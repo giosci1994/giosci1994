@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="300" viewBox="0 0 850 300" role="img" aria-label="Contribution activity">
+<title>Contribution activity</title>
+<defs>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#0969da"/><stop offset="1" stop-color="#8250df"/>
+  </linearGradient>
+  <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#8250df" stop-opacity=".35"/><stop offset="1" stop-color="#0969da" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="stroke" gradientUnits="userSpaceOnUse" x1="56" y1="0" x2="822" y2="0">
+    <stop offset="0" stop-color="#0969da"/><stop offset="1" stop-color="#8250df"/>
+  </linearGradient>
+  <clipPath id="plot"><rect x="0" y="98" width="850" height="158"/></clipPath>
+</defs>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #1f2328; }
+  .title { font-size: 11px; font-weight: 600; letter-spacing: .08em; fill: #59636e; }
+  .muted { fill: #59636e; }
+  .num { font-variant-numeric: tabular-nums; }
+  .accent { fill: url(#accent); }
+  .fade { animation: fade .7s ease-out both; }
+  @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  .line { animation: draw 1.6s ease-out both; }
+  @keyframes draw { from { stroke-dasharray: 1; stroke-dashoffset: 1; } to { stroke-dasharray: 1; stroke-dashoffset: 0; } }
+  .pulse { transform-origin: 822px 236.4px; animation: pulse 2s ease-out 1.6s infinite; opacity: 0; }
+  @keyframes pulse { from { transform: scale(1); opacity: .6; } to { transform: scale(3.2); opacity: 0; } }
+</style>
+<rect x=".5" y=".5" width="849" height="299" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+
+<text x="24" y="38" font-size="17" font-weight="600">Contribution activity</text>
+<text x="24" y="60" class="muted" font-size="12">Weekly contributions over the last 12 months</text>
+<text x="822" y="40" class="num accent" font-size="24" font-weight="700" text-anchor="end">1,335</text>
+<text x="822" y="60" class="muted" font-size="12" text-anchor="end">contributions</text>
+<line x1="56" y1="252" x2="822" y2="252" stroke="#eaeef2" stroke-width="1"/>
+<text x="44" y="256" class="num muted" font-size="11" text-anchor="end">0</text>
+<line x1="56" y1="203.3" x2="822" y2="203.3" stroke="#eaeef2" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="44" y="207.3" class="num muted" font-size="11" text-anchor="end">50</text>
+<line x1="56" y1="154.7" x2="822" y2="154.7" stroke="#eaeef2" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="44" y="158.7" class="num muted" font-size="11" text-anchor="end">100</text>
+<line x1="56" y1="106" x2="822" y2="106" stroke="#eaeef2" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="44" y="110" class="num muted" font-size="11" text-anchor="end">150</text>
+<text x="116.1" y="274" class="muted" font-size="11" text-anchor="middle">Feb</text>
+<text x="176.2" y="274" class="muted" font-size="11" text-anchor="middle">Mar</text>
+<text x="236.2" y="274" class="muted" font-size="11" text-anchor="middle">Apr</text>
+<text x="296.3" y="274" class="muted" font-size="11" text-anchor="middle">May</text>
+<text x="371.4" y="274" class="muted" font-size="11" text-anchor="middle">Jun</text>
+<text x="431.5" y="274" class="muted" font-size="11" text-anchor="middle">Jul</text>
+<text x="491.6" y="274" class="muted" font-size="11" text-anchor="middle">Aug</text>
+<text x="566.7" y="274" class="muted" font-size="11" text-anchor="middle">Sep</text>
+<text x="626.7" y="274" class="muted" font-size="11" text-anchor="middle">Oct</text>
+<text x="701.8" y="274" class="muted" font-size="11" text-anchor="middle">Nov</text>
+<text x="761.9" y="274" class="muted" font-size="11" text-anchor="middle">Dec</text>
+<text x="822" y="274" class="muted" font-size="11" text-anchor="middle">Jan ’27</text>
+<g clip-path="url(#plot)">
+  <path d="M56,252C61,247.1 66,237.4 71,237.4C76,237.4 81,244.1 86,246.2C91,248.2 96.1,251 101.1,251C106.1,251 111.1,234.5 116.1,234.5C121.1,234.5 126.1,250.4 131.1,251C136.1,251.6 141.1,252 146.1,252C151.1,252 156.1,252 161.1,252C166.1,252 171.2,252 176.2,252C181.2,252 186.2,252 191.2,252C196.2,252 201.2,252 206.2,252C211.2,252 216.2,252 221.2,252C226.2,252 231.2,252 236.2,252C241.2,252 246.2,252 251.3,252C256.3,252 261.3,234.5 266.3,234.5C271.3,234.5 276.3,252 281.3,252C286.3,252 291.3,252 296.3,252C301.3,252 306.3,252 311.3,252C316.3,252 321.3,252 326.4,252C331.4,252 336.4,252 341.4,252C346.4,252 351.4,252 356.4,252C361.4,252 366.4,252 371.4,252C376.4,252 381.4,252 386.4,252C391.4,252 396.4,238.4 401.5,238.4C406.5,238.4 411.5,252 416.5,252C421.5,252 426.5,250.2 431.5,249.1C436.5,248 441.5,247.5 446.5,245.2C451.5,242.9 456.5,210.1 461.5,210.1C466.5,210.1 471.5,217.1 476.5,220.9C481.6,224.6 486.6,227.7 491.6,232.5C496.6,237.4 501.6,252 506.6,252C511.6,252 516.6,252 521.6,252C526.6,252 531.6,252 536.6,252C541.6,252 546.6,252 551.6,252C556.7,252 561.7,252 566.7,252C571.7,252 576.7,252 581.7,252C586.7,252 591.7,252 596.7,252C601.7,252 606.7,202.4 611.7,202.4C616.7,202.4 621.7,224.7 626.7,224.7C631.8,224.7 636.8,204 641.8,193.6C646.8,183.2 651.8,162.5 656.8,162.5C661.8,162.5 666.8,205.3 671.8,205.3C676.8,205.3 681.8,201.4 686.8,195.5C691.8,189.7 696.8,125.6 701.8,107.9C706.8,90.3 711.9,70 716.9,70C721.9,70 726.9,189.7 731.9,189.7C736.9,189.7 741.9,51.5 746.9,51.5C751.9,51.5 756.9,129.4 761.9,152.7C766.9,176.1 771.9,190.6 776.9,206.3C781.9,221.9 787,248.1 792,248.1C797,248.1 802,207.2 807,207.2C812,207.2 817,226.7 822,236.4L822,252L56,252Z" fill="url(#fill)" class="fade" style="animation-delay:.6s"/>
+  <path d="M56,252C61,247.1 66,237.4 71,237.4C76,237.4 81,244.1 86,246.2C91,248.2 96.1,251 101.1,251C106.1,251 111.1,234.5 116.1,234.5C121.1,234.5 126.1,250.4 131.1,251C136.1,251.6 141.1,252 146.1,252C151.1,252 156.1,252 161.1,252C166.1,252 171.2,252 176.2,252C181.2,252 186.2,252 191.2,252C196.2,252 201.2,252 206.2,252C211.2,252 216.2,252 221.2,252C226.2,252 231.2,252 236.2,252C241.2,252 246.2,252 251.3,252C256.3,252 261.3,234.5 266.3,234.5C271.3,234.5 276.3,252 281.3,252C286.3,252 291.3,252 296.3,252C301.3,252 306.3,252 311.3,252C316.3,252 321.3,252 326.4,252C331.4,252 336.4,252 341.4,252C346.4,252 351.4,252 356.4,252C361.4,252 366.4,252 371.4,252C376.4,252 381.4,252 386.4,252C391.4,252 396.4,238.4 401.5,238.4C406.5,238.4 411.5,252 416.5,252C421.5,252 426.5,250.2 431.5,249.1C436.5,248 441.5,247.5 446.5,245.2C451.5,242.9 456.5,210.1 461.5,210.1C466.5,210.1 471.5,217.1 476.5,220.9C481.6,224.6 486.6,227.7 491.6,232.5C496.6,237.4 501.6,252 506.6,252C511.6,252 516.6,252 521.6,252C526.6,252 531.6,252 536.6,252C541.6,252 546.6,252 551.6,252C556.7,252 561.7,252 566.7,252C571.7,252 576.7,252 581.7,252C586.7,252 591.7,252 596.7,252C601.7,252 606.7,202.4 611.7,202.4C616.7,202.4 621.7,224.7 626.7,224.7C631.8,224.7 636.8,204 641.8,193.6C646.8,183.2 651.8,162.5 656.8,162.5C661.8,162.5 666.8,205.3 671.8,205.3C676.8,205.3 681.8,201.4 686.8,195.5C691.8,189.7 696.8,125.6 701.8,107.9C706.8,90.3 711.9,70 716.9,70C721.9,70 726.9,189.7 731.9,189.7C736.9,189.7 741.9,51.5 746.9,51.5C751.9,51.5 756.9,129.4 761.9,152.7C766.9,176.1 771.9,190.6 776.9,206.3C781.9,221.9 787,248.1 792,248.1C797,248.1 802,207.2 807,207.2C812,207.2 817,226.7 822,236.4" pathLength="1" fill="none" stroke="url(#stroke)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="line"/>
+</g>
+<g class="fade" style="animation-delay:1.4s">
+  <circle cx="746.9" cy="98" r="4" fill="#ffffff" stroke="#8250df" stroke-width="2"/>
+  <text x="746.9" y="86" font-size="11" text-anchor="middle"><tspan class="muted">↑ off scale </tspan><tspan class="num" font-weight="600">206</tspan></text>
+</g>
+<circle cx="822" cy="236.4" r="4" fill="#8250df" class="pulse"/>
+<circle cx="822" cy="236.4" r="4" fill="#8250df"/>
+<text x="822" y="290" class="muted" font-size="10" text-anchor="end">updated 2 Jan 2027 · refreshed daily</text>
+</svg>
